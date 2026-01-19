@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<?import javafx.scene.Group?>
+<Group  fx:id="root" fx:controller="edu.tk.game3d.controller.BaseController" xmlns:fx="http://javafx.com/fxml">
+</Group>
